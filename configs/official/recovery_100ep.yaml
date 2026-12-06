@@ -1,0 +1,33 @@
+model:
+  teacher: DiT-XL/2
+  image_size: 256
+  num_classes: 1000
+training:
+  epochs: 100
+  global_batch_size: 256
+  global_seed: 2026
+  num_workers: 8
+  learning_rate: 0.0002
+  min_learning_rate: 2.0e-05
+  constant_epochs: 60
+  weight_decay: 0.0
+  betas:
+  - 0.9
+  - 0.999
+  epsilon: 1.0e-08
+  precision: bf16
+  ema_decay: 0.9999
+  grad_clip_norm: 1.0
+  loop_condition_max_norm: 5.0
+  log_every: 100
+  checkpoint_every_epochs: 1
+feature_kd:
+  alignment: group_end
+  mask_mode: teacher
+  sigma_multiplier: 2.0
+  loss_type: mse
+  eps: 1.0e-08
+  l2_normalize: false
+  layer_normalize: false
+  weight: 0.01
+output_kd_weight: 0.9

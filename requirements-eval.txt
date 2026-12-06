@@ -1,0 +1,5 @@
+# Can be installed in a separate evaluation environment.
+numpy==1.26.4
+scipy==1.11.4
+tensorflow==2.15.1
+tqdm==4.70.0

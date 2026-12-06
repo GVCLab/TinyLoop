@@ -1,0 +1,30 @@
+training:
+  epochs: 1
+  global_batch_size: 128
+  global_seed: 0
+  num_workers: 4
+  precision: bf16
+  learning_rate: 0.0001
+  architecture_lr: 0.001
+  weight_decay: 0.0
+  betas:
+  - 0.9
+  - 0.999
+  epsilon: 1.0e-08
+  ema_decay: 0.999
+  grad_clip_norm: 1.0
+  log_every: 100
+lora:
+  rank: 8
+  alpha: 16
+  exclude: []
+selection:
+  group_size: 2
+  keep_per_group: 1
+  tau:
+  - 4.0
+  - 0.1
+  scaling:
+  - 100.0
+  - 100.0
+  export_weights_source: ema

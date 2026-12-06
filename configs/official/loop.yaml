@@ -1,0 +1,47 @@
+training:
+  epochs: 1
+  global_batch_size: 256
+  global_seed: 0
+  num_workers: 8
+  learning_rate: 0.0002
+  min_learning_rate: 0.0002
+  weight_decay: 0.0
+  betas:
+  - 0.9
+  - 0.999
+  epsilon: 1.0e-08
+  precision: bf16
+  ema_decay: 0.9999
+  grad_clip_norm: 1.0
+  loop_condition_max_norm: 5.0
+  log_every: 100
+  checkpoint_every_epochs: 1
+feature_kd:
+  alignment: group_end
+  mask_mode: teacher
+  sigma_multiplier: 2.0
+  loss_type: mse
+  eps: 1.0e-08
+  l2_normalize: false
+  layer_normalize: false
+  weight: 0.01
+output_kd_weight: 0.9
+loop_search:
+  max_loop_count: 4
+  architecture_lr: 0.001
+  hard_concrete:
+    temperature: 0.6666666666666666
+    gamma: -0.1
+    zeta: 1.1
+    threshold: 0.5
+    eps: 1.0e-06
+    init_logit: 0.5
+  selection:
+    metric: deterministic_total_loss
+    every_epochs: 1
+    eval_batches: 256
+    batch_size: 4
+    seed: 2026
+    kd_loss_weight: 0.9
+    feature_kd_weight: 0.01
+  condition_enabled: true

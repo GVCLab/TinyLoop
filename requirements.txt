@@ -1,0 +1,12 @@
+# Python 3.10; install the matching PyTorch wheel for your CUDA platform.
+torch==2.11.0
+torchvision==0.26.0
+timm==1.0.28
+numpy==1.26.4
+Pillow==12.3.0
+PyYAML==6.0.3
+diffusers==0.39.0
+torchtune==0.6.1
+torchao==0.17.0
+safetensors==0.8.0
+tqdm==4.70.0
