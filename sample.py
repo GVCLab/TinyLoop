@@ -8,10 +8,10 @@ import numpy as np
 from PIL import Image
 import torch
 import torch.distributed as dist
-from diffusion import create_diffusion
-from models import DiT
-from architecture import load_architecture
-from utils import setup
+from tinyloop.diffusion import create_diffusion
+from tinyloop.models import DiT
+from tinyloop.architecture import load_architecture
+from tinyloop.utils import setup
 
 
 def pack_samples(directory, count, output):

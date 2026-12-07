@@ -7,20 +7,20 @@ import unittest
 import numpy as np
 from PIL import Image
 import torch
-from data import FeatureDataset
-from diffusion import create_diffusion
-from loop_search_selection import CalibrationPlan, evaluate_architecture
-from model_loading import initialize_student
+from tinyloop.data import FeatureDataset
+from tinyloop.diffusion import create_diffusion
+from tinyloop.loop_search_selection import CalibrationPlan, evaluate_architecture
+from tinyloop.model_loading import initialize_student
 from sample import sample_batch, pack_samples
 from train_prune import prepare_search_model, selected_ids, export_architecture
 from train_loop import SelectionConfig
-from architecture import load_architecture
+from tinyloop.architecture import load_architecture
 from test_core import tiny_teacher, tiny_arch
 
 
 class PipelineTests(unittest.TestCase):
     def test_prune_lora_gumbel_backward_export(self):
-        from pruning_model import DiT as PruningDiT
+        from tinyloop.pruning_model import DiT as PruningDiT
         dense=tiny_teacher()
         model=PruningDiT(input_size=4,patch_size=2,hidden_size=32,depth=4,num_heads=4,num_classes=10,groups=[[1,2],[1,2]])
         adapters,gates=prepare_search_model(model,dense.state_dict(),{'rank':8,'alpha':16,'exclude':[]})
@@ -49,11 +49,12 @@ class PipelineTests(unittest.TestCase):
         import json
         from unittest.mock import patch
         import yaml
-        import train_prune, train_loop, train_recovery, sample, model_loading
-        from architecture import read_yaml
-        from models import DiT
-        from pruning_model import DiT as PruningDiT
-        from utils import setup
+        import train_prune, train_loop, train_recovery, sample
+        from tinyloop import model_loading
+        from tinyloop.architecture import read_yaml
+        from tinyloop.models import DiT
+        from tinyloop.pruning_model import DiT as PruningDiT
+        from tinyloop.utils import setup
 
         root = Path(__file__).resolve().parents[1]
         fixed = (root/'configs/official/architecture.yaml').read_bytes()

@@ -11,14 +11,14 @@ import torch
 import torch.distributed as dist
 import torch.nn.functional as F
 
-from architecture import load_architecture, read_yaml
-from data import FeatureDataset
-from diffusion import create_diffusion
-from model_loading import load_dense, initialize_student
+from tinyloop.architecture import load_architecture, read_yaml
+from tinyloop.data import FeatureDataset
+from tinyloop.diffusion import create_diffusion
+from tinyloop.model_loading import load_dense, initialize_student
 from sample import sample_batch, pack_samples
 from tools.materialize_official import verify_initialization
-from training import DistillationTrainer
-from utils import setup, make_loader
+from tinyloop.training import DistillationTrainer
+from tinyloop.utils import setup, make_loader
 
 
 def parse_args(argv=None):

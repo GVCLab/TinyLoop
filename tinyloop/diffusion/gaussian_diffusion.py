@@ -11,7 +11,7 @@ import torch as th
 import enum
 
 from .diffusion_utils import discretized_gaussian_log_likelihood, normal_kl
-from feature_kd import aggregate_group_feature_kd_losses, compute_masked_feature_kd
+from tinyloop.feature_kd import aggregate_group_feature_kd_losses, compute_masked_feature_kd
 
 
 def mean_flat(tensor):

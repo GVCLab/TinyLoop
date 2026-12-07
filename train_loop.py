@@ -3,13 +3,13 @@ import argparse
 from dataclasses import dataclass
 from pathlib import Path
 import torch.distributed as dist
-from data import FeatureDataset
-from loop_search import HardConcreteConfig, configure_search_model
-from loop_search_selection import CalibrationPlan, BestArchitectureTracker, evaluate_architecture, export_best_architecture
-from model_loading import load_dense, initialize_student
-from architecture import read_yaml, load_architecture
-from training import DistillationTrainer
-from utils import setup, make_loader, rng_state, restore_rng
+from tinyloop.data import FeatureDataset
+from tinyloop.loop_search import HardConcreteConfig, configure_search_model
+from tinyloop.loop_search_selection import CalibrationPlan, BestArchitectureTracker, evaluate_architecture, export_best_architecture
+from tinyloop.model_loading import load_dense, initialize_student
+from tinyloop.architecture import read_yaml, load_architecture
+from tinyloop.training import DistillationTrainer
+from tinyloop.utils import setup, make_loader, rng_state, restore_rng
 
 
 @dataclass(frozen=True)

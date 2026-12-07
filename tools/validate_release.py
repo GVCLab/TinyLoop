@@ -81,7 +81,7 @@ def main():
     p.add_argument('--imports',action='store_true')
     a=p.parse_args(); failures=validate()
     if a.imports:
-        for module in ['models','pruning_model','architecture','numerics','training','train_prune','train_loop','train_recovery','sample']:
+        for module in ['tinyloop.models','tinyloop.pruning_model','tinyloop.architecture','tinyloop.numerics','tinyloop.training','train_prune','train_loop','train_recovery','sample']:
             try: importlib.import_module(module); print('PASS import',module)
             except Exception as e: failures.append(f'{module}: {e}'); print('FAIL import',module,type(e).__name__,str(e))
     sys.exit(bool(failures))

@@ -1,7 +1,7 @@
 """Strict dense-to-compact initialization with a single original weight source."""
 from collections.abc import Mapping
 import torch
-from models import DiT, DiT_XL_2
+from tinyloop.models import DiT, DiT_XL_2
 
 
 def load_dense(path):

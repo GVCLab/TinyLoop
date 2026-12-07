@@ -2,11 +2,11 @@
 import argparse
 from pathlib import Path
 import torch.distributed as dist
-from data import FeatureDataset
-from model_loading import load_dense, initialize_student
-from architecture import read_yaml, load_architecture
-from training import DistillationTrainer
-from utils import setup, make_loader, rng_state, restore_rng
+from tinyloop.data import FeatureDataset
+from tinyloop.model_loading import load_dense, initialize_student
+from tinyloop.architecture import read_yaml, load_architecture
+from tinyloop.training import DistillationTrainer
+from tinyloop.utils import setup, make_loader, rng_state, restore_rng
 
 
 def parse_args(argv=None):

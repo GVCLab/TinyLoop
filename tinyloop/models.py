@@ -14,7 +14,7 @@ import torch.nn as nn
 import numpy as np
 import math
 from timm.models.vision_transformer import PatchEmbed, Mlp
-from numerics import DiTAttention
+from tinyloop.numerics import DiTAttention
 
 
 def modulate(x, shift, scale):
@@ -292,7 +292,7 @@ class DiT(nn.Module):
 
     def _forward_loop_blocks(self, x, c):
         """Run retained blocks without copying parameters; retain final KD output."""
-        from loop_execution import execute_loop_blocks
+        from tinyloop.loop_execution import execute_loop_blocks
         architecture = getattr(self, 'loop_search_architecture', None)
         if architecture is None:
             return execute_loop_blocks(self, x, c)

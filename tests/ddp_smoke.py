@@ -5,9 +5,9 @@ from pathlib import Path
 import torch
 import torch.distributed as dist
 from tests.test_core import tiny_teacher,tiny_arch,recovery_config
-from model_loading import initialize_student
-from training import DistillationTrainer
-from utils import setup
+from tinyloop.model_loading import initialize_student
+from tinyloop.training import DistillationTrainer
+from tinyloop.utils import setup
 
 
 def main():
