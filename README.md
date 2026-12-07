@@ -1,4 +1,12 @@
-# TinyLoop
+# TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs
+
+**Official implementation of TinyLoop.**
+
+**Bochong Zhang¹, Peng-Tao Jiang², Chengcheng Liu², Bo Li², Bin Li¹, Xuhui Fan³, Chi-Man Pun⁴, Xiaodong Cun⁵**
+
+¹ Fudan University · ² Vivo · ³ Macquarie University · ⁴ University of Macau · ⁵ Great Bay University
+
+For interactive architecture exploration, quantitative comparisons, methodological illustrations, and qualitative generation results, please visit our [project page](https://tiny-loop.github.io/).
 
 TinyLoop prunes pretrained DiT blocks, searches how often to execute each retained block, and recovers the compact model with diffusion and teacher–student distillation. Repeated executions share weights and use learned loop-index conditions.
 
