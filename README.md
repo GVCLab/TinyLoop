@@ -2,22 +2,18 @@
 
 <h2 align="center"><img src="https://tiny-loop.github.io/assets/loop-mark.svg?v=gvc-orange-20261207" alt="TinyLoop logo" width="24" height="24" align="absmiddle" /> TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs</h2>
 
-<a href="https://github.com/Bochong01">Bochong Zhang</a><sup>1,5</sup>, <a href="https://pengtaojiang.github.io/">Peng-Tao Jiang</a><sup>2,&#42;</sup>, <a href="https://scholar.google.com/scholar?q=%22Chengcheng+Liu%22+%22Peng-Tao+Jiang%22">Chengcheng Liu</a><sup>2</sup>, <a href="https://knightlibra.github.io/">Bo Li</a><sup>2</sup>,<br>
-<a href="https://aimpressionist.github.io/">Bin Li</a><sup>1</sup>, <a href="https://xuhuifan.github.io/">Xuhui Fan</a><sup>3</sup>, <a href="https://cmpun.github.io/">Chi-Man Pun</a><sup>4</sup>, <a href="https://vinthony.github.io/academic/">Xiaodong Cun</a><sup>5,&#42;</sup>
-
-<sup>1</sup> <a href="https://www.fudan.edu.cn/">Fudan University</a> &nbsp; <sup>2</sup> <a href="https://blueimage.vivo.com/">vivo BlueImage Lab</a> &nbsp; <sup>3</sup> <a href="https://www.mq.edu.au/">Macquarie University</a><br>
-<sup>4</sup> <a href="https://www.um.edu.mo/">University of Macau</a> &nbsp; <sup>5</sup> <a href="https://gvclab.github.io/">GVC Lab</a>, <a href="https://www.gbu.edu.cn/">Great Bay University</a><br>
+<p align="center">
+<sub><a href="https://github.com/Bochong01">Bochong Zhang</a><sup>1,5</sup>, <a href="https://pengtaojiang.github.io/">Peng-Tao Jiang</a><sup>2,&#42;</sup>, <a href="https://scholar.google.com/scholar?q=%22Chengcheng+Liu%22+%22Peng-Tao+Jiang%22">Chengcheng Liu</a><sup>2</sup>, <a href="https://knightlibra.github.io/">Bo Li</a><sup>2</sup>, <a href="https://aimpressionist.github.io/">Bin Li</a><sup>1</sup>, <a href="https://xuhuifan.github.io/">Xuhui Fan</a><sup>3</sup>, <a href="https://cmpun.github.io/">Chi-Man Pun</a><sup>4</sup>, <a href="https://vinthony.github.io/academic/">Xiaodong Cun</a><sup>5,&#42;</sup></sub><br>
+<sub><sup>1</sup> <a href="https://www.fudan.edu.cn/">Fudan University</a> · <sup>2</sup> <a href="https://blueimage.vivo.com/">vivo BlueImage Lab</a> · <sup>3</sup> <a href="https://www.mq.edu.au/">Macquarie University</a> · <sup>4</sup> <a href="https://www.um.edu.mo/">University of Macau</a> · <sup>5</sup> <a href="https://gvclab.github.io/">GVC Lab</a>, <a href="https://www.gbu.edu.cn/">Great Bay University</a></sub><br>
 <sub>* Corresponding authors.</sub>
+</p>
 
-<a href="https://tiny-loop.github.io/"><img src="https://img.shields.io/badge/Project_Page-TinyLoop-f28c28?style=for-the-badge" alt="Project Page" /></a>
-<a href="https://www.python.org/downloads/release/python-3100/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10" /></a>
-<a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4b5563?style=for-the-badge" alt="Apache 2.0 License" /></a>
-
-[Highlights](#highlights) · [Gallery](#visual-comparisons) · [Method](#how-it-works) · [Results](#results) · [Get Started](#get-started) · [Citation](#citation)
+<p align="center">
+<a href="https://tiny-loop.github.io/"><img src="https://img.shields.io/badge/Project_Page-TinyLoop-f28c28?style=flat-square" alt="Project Page" /></a> <a href="https://www.python.org/downloads/release/python-3100/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4b5563?style=flat-square" alt="Apache 2.0 License" /></a><br>
+<sub><a href="#highlights">Highlights</a> · <a href="#visual-comparisons">Gallery</a> · <a href="#how-it-works">Method</a> · <a href="#results">Results</a> · <a href="#get-started">Get Started</a> · <a href="#citation">Citation</a></sub>
+</p>
 
 </div>
-
----
 
 **TinyLoop turns a pretrained diffusion Transformer into a compact model by learning which blocks to keep and how often to reuse them.** Repeated executions share the same weights, separating stored model size from execution depth.
 
