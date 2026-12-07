@@ -4,13 +4,13 @@ import math
 import torch
 import torch.distributed as dist
 from torch.nn.parallel import DistributedDataParallel as DDP
-from diffusion import create_diffusion
-from loop_search import build_search_optimizer
-from schedules import make_scheduler, learning_rate
-from feature_kd import register_group_end_feature_hooks
-from architecture import group_end_kd_pairs
-from numerics import clip_grad_norm_fp64_
-from utils import update_ema, clear_features, atomic_save, rng_state, restore_rng
+from tinyloop.diffusion import create_diffusion
+from tinyloop.loop_search import build_search_optimizer
+from tinyloop.schedules import make_scheduler, learning_rate
+from tinyloop.feature_kd import register_group_end_feature_hooks
+from tinyloop.architecture import group_end_kd_pairs
+from tinyloop.numerics import clip_grad_norm_fp64_
+from tinyloop.utils import update_ema, clear_features, atomic_save, rng_state, restore_rng
 
 
 class DistillationTrainer:

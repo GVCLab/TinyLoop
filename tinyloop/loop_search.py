@@ -84,7 +84,7 @@ class OrderedLoopArchitecture(nn.Module):
 def configure_search_model(model, topology, *, max_loop_count=4, hard_concrete=None,
                            condition_enabled=True):
     """Attach fresh conditions and ordered continuation gates to retained blocks."""
-    from architecture import LoopConfig
+    from tinyloop.architecture import LoopConfig
     if topology.enabled or topology.execution_counts:
         raise ValueError('Loop search requires a pruning-only topology')
     architecture = OrderedLoopArchitecture(topology.original_layer_ids, max_loop_count, hard_concrete)

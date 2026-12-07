@@ -204,7 +204,7 @@ NPROC_PER_NODE=4 bash scripts/train_recovery.sh --data-path data/imagenet_encode
 | Loop conditions | 29 zero-initialized vectors, including the first call of each repeated block |
 | Feature alignment | Final student execution → corresponding teacher 1:2-group endpoint (1,3,…,27) |
 
-[model_loading.py](model_loading.py) copies each retained block from its matching original DiT ID and copies all compatible non-block tensors. Strict loading checks completeness; teacher weights are frozen and independent of student storage. Search-trained weights are never inherited.
+[model_loading.py](tinyloop/model_loading.py) copies each retained block from its matching original DiT ID and copies all compatible non-block tensors. Strict loading checks completeness; teacher weights are frozen and independent of student storage. Search-trained weights are never inherited.
 
 </details>
 
@@ -255,14 +255,38 @@ DATA_PATH=data/imagenet_encoded NPROC_PER_NODE=4 bash scripts/run_official.sh
 
 ## Code map
 
+The repository root keeps the six command-line entry points. Reusable implementations
+live in the `tinyloop` package; run the existing commands from the repository root.
+
+```text
+tinyloop/
+  models.py, pruning_model.py       # Dense, compact, and pruning models
+  architecture.py, model_loading.py # Architecture configs and weight loading
+  loop_search.py                   # Differentiable loop allocation
+  loop_search_selection.py         # Calibration and architecture selection
+  loop_execution.py               # Shared-block execution
+  training.py, feature_kd.py       # Distillation and recovery
+  data.py, schedules.py            # Latent dataset and learning-rate schedules
+  numerics.py, lora_utils.py, utils.py
+  diffusion/                      # Diffusion objectives and sampling
+configs/official/                 # Official architecture and recipes
+scripts/                          # Shell launchers
+tools/                            # Asset preparation and release checks
+tests/                            # Unit, pipeline, and smoke tests
+```
+
+For Python integrations, import implementations through the package, for example
+`from tinyloop.models import DiT` or `from tinyloop.diffusion import create_diffusion`.
+Training, sampling, and shell commands are unchanged.
+
 | Task | Entry points |
 |:--|:--|
 | Official architecture and recipes | [configs/official](configs/official) |
 | Preprocess ImageNet | [preprocess.py](preprocess.py), [scripts/prepare_data.sh](scripts/prepare_data.sh) |
-| Select retained blocks | [train_prune.py](train_prune.py), [pruning_model.py](pruning_model.py) |
-| Allocate repeated executions | [train_loop.py](train_loop.py), [loop_search.py](loop_search.py) |
-| Recover generation quality | [train_recovery.py](train_recovery.py), [feature_kd.py](feature_kd.py) |
-| Execute shared blocks | [loop_execution.py](loop_execution.py) |
+| Select retained blocks | [train_prune.py](train_prune.py), [pruning_model.py](tinyloop/pruning_model.py) |
+| Allocate repeated executions | [train_loop.py](train_loop.py), [loop_search.py](tinyloop/loop_search.py) |
+| Recover generation quality | [train_recovery.py](train_recovery.py), [feature_kd.py](tinyloop/feature_kd.py) |
+| Execute shared blocks | [loop_execution.py](tinyloop/loop_execution.py) |
 | Sample and evaluate | [sample.py](sample.py), [evaluator.py](evaluator.py) |
 
 ## Citation
@@ -283,7 +307,7 @@ If TinyLoop is useful for your research, please cite:
 
 Built on [DiT](https://github.com/facebookresearch/DiT), [TinyFusion](https://github.com/VainF/TinyFusion), and [guided-diffusion](https://github.com/openai/guided-diffusion). We thank their authors for sharing their work.
 
-TinyLoop's original contributions are released under the **Apache License 2.0**; see [LICENSE](LICENSE). Third-party notices are in [licenses](licenses).
+TinyLoop's original contributions are released under the **Apache License 2.0**; see [LICENSE](LICENSE). The bundled [Apache-2.0 text](licenses/Apache-2.0.txt), [CC-BY-NC-4.0 text](licenses/CC-BY-NC-4.0.txt), and [OpenAI MIT notice](licenses/MIT-OpenAI.txt) are in [licenses](licenses). Upstream notices remain in the corresponding source files.
 
 <p align="center">
   <a href="https://tiny-loop.github.io/">Project Page</a> · <a href="https://github.com/GVCLab/TinyLoop/issues">Questions & Issues</a><br>

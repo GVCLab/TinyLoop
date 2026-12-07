@@ -71,8 +71,8 @@ class InterfaceTests(unittest.TestCase):
             self.assertIn(str(target/'samples/samples.npz'),args)
 
     def test_official_loader_horizons(self):
-        from utils import make_loader
-        from architecture import read_yaml
+        from tinyloop.utils import make_loader
+        from tinyloop.architecture import read_yaml
         class Dataset:
             def __len__(self): return 1281167
             def __getitem__(self, index): raise AssertionError('Length-only test')
@@ -96,7 +96,7 @@ class InterfaceTests(unittest.TestCase):
             self.assertEqual((label,index),(999,999)); self.assertEqual(tuple(x.shape),(3,256,256))
 
     def test_rejected_architectures(self):
-        from architecture import read_yaml,_config_from_raw
+        from tinyloop.architecture import read_yaml,_config_from_raw
         path=ROOT/'configs/official/architecture.yaml'
         for mutation in [lambda a:a['prune']['original_layer_ids'].__setitem__(0,1.5),
                          lambda a:a['loop']['layers'].__setitem__(26,0),

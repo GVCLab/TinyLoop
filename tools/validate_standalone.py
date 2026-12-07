@@ -14,7 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 
 def child():
     import importlib
-    for module in ['models','pruning_model','data','training','loop_search','loop_search_selection','architecture','sample','preprocess','evaluator']:
+    for module in ['tinyloop.models','tinyloop.pruning_model','tinyloop.data','tinyloop.training','tinyloop.loop_search','tinyloop.loop_search_selection','tinyloop.architecture','tinyloop.diffusion','tinyloop.feature_kd','tinyloop.loop_execution','tinyloop.lora_utils','tinyloop.model_loading','tinyloop.numerics','tinyloop.schedules','tinyloop.utils','sample','preprocess','evaluator']:
         loaded=importlib.import_module(module)
         assert Path(loaded.__file__).resolve().is_relative_to(ROOT),module
     print('PASS project modules resolve entirely within standalone copy',flush=True)

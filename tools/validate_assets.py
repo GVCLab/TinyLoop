@@ -19,9 +19,9 @@ def main():
     a=p.parse_args(); torch.set_num_threads(2)
     from diffusers import AutoencoderKL
     from preprocess import center_crop_arr, encode_paired_batch, save_batch
-    from data import FeatureDataset
-    from models import DiT
-    from diffusion import create_diffusion
+    from tinyloop.data import FeatureDataset
+    from tinyloop.models import DiT
+    from tinyloop.diffusion import create_diffusion
     from sample import sample_batch, pack_samples
     from torchvision import transforms
     vae=AutoencoderKL.from_pretrained(a.vae_path,local_files_only=True).eval()

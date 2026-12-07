@@ -15,7 +15,7 @@ import numpy as np
 import torch
 import yaml
 
-from utils import deterministic_execution
+from tinyloop.utils import deterministic_execution
 
 
 def atomic_write(path, writer):
@@ -135,7 +135,7 @@ def export_best_architecture(path, topology, tracker, *, max_loop_count, conditi
                     'condition': {'enabled': condition_enabled, 'init': 'zero'}},
            'summary': {'unique_blocks': len(counts), 'total_executions': sum(counts.values())},
            'loop_search_result': {**(metadata or {}), **result, 'max_loop_count': max_loop_count}}
-    from architecture import _config_from_raw
+    from tinyloop.architecture import _config_from_raw
     _config_from_raw(raw)
     atomic_write(path, lambda name: Path(name).write_text(yaml.safe_dump(raw, sort_keys=False)))
     return raw

@@ -58,7 +58,7 @@ class ReleaseTests(unittest.TestCase):
         self.assertEqual((ROOT/'LICENSE').read_bytes(),(ROOT/'licenses/Apache-2.0.txt').read_bytes())
         self.assertTrue((ROOT/'licenses/CC-BY-NC-4.0.txt').read_text().startswith('Attribution-NonCommercial 4.0 International'))
         for name in ['models.py','pruning_model.py']:
-            source=(ROOT/name).read_text()
+            source=(ROOT/'tinyloop'/name).read_text()
             self.assertIn('Copyright (c) Meta Platforms, Inc. and affiliates.',source)
             self.assertIn('licenses/CC-BY-NC-4.0.txt',source)
         self.assertIn('Copyright (c) 2021 OpenAI',(ROOT/'licenses/MIT-OpenAI.txt').read_text())

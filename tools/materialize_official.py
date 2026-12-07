@@ -2,9 +2,9 @@
 import argparse
 from pathlib import Path
 import torch
-from model_loading import load_dense, initialize_student
-from architecture import load_architecture
-from utils import atomic_save
+from tinyloop.model_loading import load_dense, initialize_student
+from tinyloop.architecture import load_architecture
+from tinyloop.utils import atomic_save
 
 
 def verify_initialization(teacher, student, architecture):

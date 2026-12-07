@@ -6,12 +6,12 @@ import torch
 import torch.distributed as dist
 from torch.nn.parallel import DistributedDataParallel as DDP
 import yaml
-from data import FeatureDataset
-from diffusion import create_diffusion
-from lora_utils import convert_to_lora_model, lora_adapter_parameters
-from pruning_model import DiT_XL_1_2
-from architecture import read_yaml, _config_from_raw
-from utils import setup, make_loader, update_ema, atomic_save
+from tinyloop.data import FeatureDataset
+from tinyloop.diffusion import create_diffusion
+from tinyloop.lora_utils import convert_to_lora_model, lora_adapter_parameters
+from tinyloop.pruning_model import DiT_XL_1_2
+from tinyloop.architecture import read_yaml, _config_from_raw
+from tinyloop.utils import setup, make_loader, update_ema, atomic_save
 
 
 def selected_ids(model):

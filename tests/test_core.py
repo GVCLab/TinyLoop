@@ -4,13 +4,13 @@ import tempfile
 from pathlib import Path
 import unittest
 import torch
-from models import DiT
-from model_loading import initialize_student
-from architecture import LoopConfig, load_architecture, read_yaml
-from schedules import learning_rate, make_scheduler
-from training import DistillationTrainer
-from loop_search import HardConcreteConfig, configure_search_model
-from loop_search_selection import BestArchitectureTracker, export_best_architecture
+from tinyloop.models import DiT
+from tinyloop.model_loading import initialize_student
+from tinyloop.architecture import LoopConfig, load_architecture, read_yaml
+from tinyloop.schedules import learning_rate, make_scheduler
+from tinyloop.training import DistillationTrainer
+from tinyloop.loop_search import HardConcreteConfig, configure_search_model
+from tinyloop.loop_search_selection import BestArchitectureTracker, export_best_architecture
 ROOT=Path(__file__).resolve().parents[1]
 torch.set_num_threads(2)
 
@@ -137,7 +137,7 @@ class CoreTests(unittest.TestCase):
         trainer.close()
 
     def test_mask_formula(self):
-        from feature_kd import compute_masked_feature_kd
+        from tinyloop.feature_kd import compute_masked_feature_kd
         s=torch.randn(2,4,32,requires_grad=True); t=torch.randn_like(s); t[0,0,0]=100
         loss,_=compute_masked_feature_kd(s,t)
         var,mean=torch.var_mean(t,dim=(1,2),keepdim=True); mask=(t-mean).abs()<2*var.sqrt()
