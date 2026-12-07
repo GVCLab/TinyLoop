@@ -2,7 +2,7 @@
 
 <img src="https://tiny-loop.github.io/assets/loop-mark.svg?v=gvc-orange-20261207" alt="TinyLoop logo" width="64" />
 
-# TinyLoop : Selective Block Looping Makes Parameter-Efficient DiTs
+## TinyLoop : Selective Block Looping Makes Parameter-Efficient DiTs
 
 <a href="https://github.com/Bochong01">Bochong Zhang</a><sup>1,5</sup>, <a href="https://pengtaojiang.github.io/">Peng-Tao Jiang</a><sup>2,&#42;</sup>, <a href="https://scholar.google.com/scholar?q=%22Chengcheng+Liu%22+%22Peng-Tao+Jiang%22">Chengcheng Liu</a><sup>2</sup>, <a href="https://knightlibra.github.io/">Bo Li</a><sup>2</sup>,<br>
 <a href="https://aimpressionist.github.io/">Bin Li</a><sup>1</sup>, <a href="https://xuhuifan.github.io/">Xuhui Fan</a><sup>3</sup>, <a href="https://cmpun.github.io/">Chi-Man Pun</a><sup>4</sup>, <a href="https://vinthony.github.io/academic/">Xiaodong Cun</a><sup>5,&#42;</sup>
