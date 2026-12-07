@@ -5,13 +5,11 @@
 # TinyLoop
 ### Selective Block Looping Makes Parameter-Efficient DiTs
 
-**Keep fewer blocks. Reuse their weights. Recover generation quality.**
+<a href="https://github.com/Bochong01">Bochong Zhang</a><sup>1,5</sup>, <a href="https://pengtaojiang.github.io/">Peng-Tao Jiang</a><sup>2,&#42;</sup>, <a href="https://scholar.google.com/scholar?q=%22Chengcheng+Liu%22+%22Peng-Tao+Jiang%22">Chengcheng Liu</a><sup>2</sup>, <a href="https://knightlibra.github.io/">Bo Li</a><sup>2</sup>,<br>
+<a href="https://aimpressionist.github.io/">Bin Li</a><sup>1</sup>, <a href="https://xuhuifan.github.io/">Xuhui Fan</a><sup>3</sup>, <a href="https://cmpun.github.io/">Chi-Man Pun</a><sup>4</sup>, <a href="https://vinthony.github.io/academic/">Xiaodong Cun</a><sup>5,&#42;</sup>
 
-Bochong Zhang<sup>1,5</sup>, Peng-Tao Jiang<sup>2,&#42;</sup>, Chengcheng Liu<sup>2</sup>, Bo Li<sup>2</sup>,<br>
-Bin Li<sup>1</sup>, Xuhui Fan<sup>3</sup>, Chi-Man Pun<sup>4</sup>, Xiaodong Cun<sup>5,&#42;</sup>
-
-<sup>1</sup> Fudan University &nbsp; <sup>2</sup> vivo BlueImage Lab &nbsp; <sup>3</sup> Macquarie University<br>
-<sup>4</sup> University of Macau &nbsp; <sup>5</sup> GVC Lab, Great Bay University<br>
+<sup>1</sup> <a href="https://www.fudan.edu.cn/">Fudan University</a> &nbsp; <sup>2</sup> <a href="https://blueimage.vivo.com/">vivo BlueImage Lab</a> &nbsp; <sup>3</sup> <a href="https://www.mq.edu.au/">Macquarie University</a><br>
+<sup>4</sup> <a href="https://www.um.edu.mo/">University of Macau</a> &nbsp; <sup>5</sup> <a href="https://gvclab.github.io/">GVC Lab</a>, <a href="https://www.gbu.edu.cn/">Great Bay University</a><br>
 <sub>* Corresponding authors.</sub>
 
 <a href="https://tiny-loop.github.io/"><img src="https://img.shields.io/badge/Project_Page-TinyLoop-f28c28?style=for-the-badge" alt="Project Page" /></a>
