@@ -15,13 +15,7 @@
 
 </div>
 
-**TinyLoop turns a pretrained diffusion Transformer into a compact model by learning which blocks to keep and how often to reuse them.** Repeated executions share the same weights, separating stored model size from execution depth.
-
-<div align="center">
-
-**DiT-XL/2: 28 → 14 unique blocks · 675M → 340M parameters · 2.76 FID on ImageNet-256**
-
-</div>
+**TinyLoop turns a pretrained diffusion Transformer into a compact model by learning which blocks to keep and how often to reuse them.**
 
 ## Visual comparisons
 
