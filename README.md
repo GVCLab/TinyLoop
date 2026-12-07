@@ -1,10 +1,16 @@
-# TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs
+<h1 align="center">TinyLoop: Selective Block Looping<br>Makes Parameter-Efficient DiTs</h1>
 
-**Official implementation of TinyLoop.**
+<!-- <p align="center"><strong>Official implementation of TinyLoop.</strong></p> -->
 
-**Bochong Zhang¹, Peng-Tao Jiang², Chengcheng Liu², Bo Li², Bin Li¹, Xuhui Fan³, Chi-Man Pun⁴, Xiaodong Cun⁵**
+<p align="center">
+  Bochong Zhang¹, Peng-Tao Jiang², Chengcheng Liu², Bo Li², Bin Li¹, Xuhui Fan³, Chi-Man Pun⁴, Xiaodong Cun⁵
+</p>
 
-¹ Fudan University · ² Vivo · ³ Macquarie University · ⁴ University of Macau · ⁵ Great Bay University
+<p align="center">
+  ¹ Fudan University · ² Vivo · ³ Macquarie University · ⁴ University of Macau · ⁵ Great Bay University
+</p>
+
+---
 
 For interactive architecture exploration, quantitative comparisons, methodological illustrations, and qualitative generation results, please visit our [project page](https://tiny-loop.github.io/).
 
