@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="https://tiny-loop.github.io/"><img src="https://img.shields.io/badge/Project_Page-TinyLoop-f28c28?style=flat-square" alt="Project Page" /></a> <a href="https://www.python.org/downloads/release/python-3100/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4b5563?style=flat-square" alt="Apache 2.0 License" /></a><br>
+<a href="https://tiny-loop.github.io/"><img src="https://img.shields.io/badge/Project_Page-TinyLoop-f28c28?style=flat-square" alt="Project Page" /></a> <a href="https://arxiv.org/abs/2612.10823"><img src="https://img.shields.io/badge/arXiv-2612.10823-B31B1B?style=flat-square&amp;logo=arxiv&amp;logoColor=white" alt="arXiv:2612.10823" /></a> <a href="https://www.python.org/downloads/release/python-3100/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3.10" /></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-4b5563?style=flat-square" alt="Apache 2.0 License" /></a><br>
 <sub><a href="#highlights">Highlights</a> · <a href="#visual-comparisons">Gallery</a> · <a href="#how-it-works">Method</a> · <a href="#results">Results</a> · <a href="#get-started">Get Started</a> · <a href="#citation">Citation</a></sub>
 </p>
 
@@ -295,11 +295,14 @@ If TinyLoop is useful for your research, please cite:
 
 ```bibtex
 @misc{zhang2026tinyloop,
-  title  = {TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs},
-  author = {Bochong Zhang and Peng-Tao Jiang and Chengcheng Liu and Bo Li
-            and Bin Li and Xuhui Fan and Chi-Man Pun and Xiaodong Cun},
-  year   = {2026},
-  url    = {https://tiny-loop.github.io/}
+  title         = {{TinyLoop}: Selective Block Looping Makes Parameter-Efficient {DiTs}},
+  author        = {Bochong Zhang and Peng-Tao Jiang and Chengcheng Liu and Bo Li
+                   and Bin Li and Xuhui Fan and Chi-Man Pun and Xiaodong Cun},
+  year          = {2026},
+  eprint        = {2612.10823},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.10823}
 }
 ```
 
